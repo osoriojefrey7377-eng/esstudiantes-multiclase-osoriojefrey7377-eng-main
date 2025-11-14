@@ -1,0 +1,284 @@
+{
+  "tests": [
+    {
+      "name": "Compilación del proyecto",
+      "setup": "",
+      "run": "mvn clean compile",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Test: Constructor válido",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testConstructorValido",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Constructor con nombre vacío",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testConstructorNombreVacio",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Constructor con código vacío",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testConstructorCodigoVacio",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Constructor con semestre inválido",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testConstructorSemestreInvalido",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Agregar asignatura",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testAgregarAsignatura",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Límite de asignaturas",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testLimiteAsignaturas",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Calcular promedio general",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testCalcularPromedioGeneral",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 4
+    },
+    {
+      "name": "Test: Promedio sin asignaturas",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testPromedioSinAsignaturas",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Clasificación Excelente",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testClasificacionExcelente",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Clasificación Bueno",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testClasificacionBueno",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Clasificación Aceptable",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testClasificacionAceptable",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Clasificación Regular",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testClasificacionRegular",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Clasificación Deficiente",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testClasificacionDeficiente",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Contar aprobadas",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testContarAprobadas",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Contar reprobadas",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testContarReprobadas",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Contar aprobadas solo completas",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testContarAprobadasSoloCompletas",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 4
+    },
+    {
+      "name": "Test: Contar reprobadas solo completas",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testContarReprobadasSoloCompletas",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 4
+    },
+    {
+      "name": "Test: Estado académico Regular",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testEstadoAcademicoRegular",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Estado académico Advertencia",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testEstadoAcademicoAdvertencia",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Estado académico Prueba Académica",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testEstadoAcademicoPruebaAcademica",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Encontrar mejor asignatura",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testEncontrarMejorAsignatura",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 4
+    },
+    {
+      "name": "Test: Encontrar peor asignatura",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testEncontrarPeorAsignatura",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 4
+    },
+    {
+      "name": "Test: Encontrar mejor nota individual",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testEncontrarMejorNotaIndividual",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 4
+    },
+    {
+      "name": "Test: Encontrar peor nota individual",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testEncontrarPeorNotaIndividual",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 4
+    },
+    {
+      "name": "Test: Caso completo María González",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testCasoCompletoMariaGonzalez",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 5
+    },
+    {
+      "name": "Test: Mostrar reporte completo",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testMostrarReporteCompleto",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 3
+    },
+    {
+      "name": "Test: Asignatura con porcentajes inválidos",
+      "setup": "",
+      "run": "mvn test -Dtest=EstudianteTest#testAsignaturaConPorcentajesInvalidos",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 4
+    }
+  ]
+}
